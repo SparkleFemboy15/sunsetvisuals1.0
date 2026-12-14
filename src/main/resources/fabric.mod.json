@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "sunsetvisuals",
+  "version": "${version}",
+  "name": "Sunset Visuals",
+  "description": "A client-side visual customization mod for Minecraft 1.21.11.",
+  "authors": ["Sunset Visuals"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.sunset.visuals.SunsetVisualsClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

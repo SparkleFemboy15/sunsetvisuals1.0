@@ -1,0 +1,9 @@
+FlostVisual JAR inspection — class-name inventory only; not a claim that every feature is implemented.
+
+Visual modules identified:
+ArmorTint, Atmosphere, BetterMinecraft, Blink, BlockOverlay, Crosshair, Cubes, CustomFOV, CustomHand, CustomWorld, FullBright, HitColor, HitEffect, ItemPhysic, MotionBlur, MyNametag, NoFluid, Optimize, Performance, Prediction, ReachCircle, TNTTimer, WorldParticles.
+
+HUD/GUI-related classes identified:
+HUD, AspectRatio, DamageNumbers, TotemTracker, KeybindsElement, and several custom screen/editor classes.
+
+Combat/cosmetic/utility module class names also exist in the archive. They are not automatically implemented or copied into this clean project. Feature scope will be confirmed individually, and unrelated gameplay automation will not be silently added to a visual-only client.
